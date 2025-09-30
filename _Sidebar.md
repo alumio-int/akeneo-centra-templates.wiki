@@ -4,7 +4,7 @@
 
 ### Synchronization of Categories
 
-* [Introduction](https://github.com/alumio-int/akeneo-centra-templates/wiki/Automatic-categories-synchronization-setup)
+* [Introduction](https://github.com/alumio-int/akeneo-centra-templates/wiki/Categories-Synchronization-from-Akeneo-to-Centra)
 * [Fetching categories from Akeneo](https://github.com/alumio-int/akeneo-centra-templates/wiki/Fetching-categories-from-Akeneo)
 * [Sending category into Centra](https://github.com/alumio-int/akeneo-centra-templates/wiki/Sending-categories-to-Centra)
 * [Automatic categories synchronization setup](https://github.com/alumio-int/akeneo-centra-templates/wiki/Automatic-categories-synchronization-setup)
