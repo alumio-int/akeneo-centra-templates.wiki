@@ -11,7 +11,7 @@
 
 ### Brands Synchronization from Akeneo to Centra
 * [Introduction](https://github.com/alumio-int/akeneo-centra-templates/wiki/Brands-Synchronization-from-Akeneo-to-Centra)
-* [Fetching brands from Akeneo](https://github.com/alumio-int/akeneo-centra-templates/wiki/Fetching-brands-from-Akeneo) by running the Incoming **"Akeneo - Fetch - Brands"**.
+* [Fetching brands from Akeneo](https://github.com/alumio-int/akeneo-centra-templates/wiki/Fetching-brands-from-Akeneo)
 * [Sending brands into Centra](https://github.com/alumio-int/akeneo-centra-templates/wiki/Sending-brands-to-Centra)
 * [Automatic brands synchronization setup
 ](https://github.com/alumio-int/akeneo-centra-templates/wiki/Automatic-brands-synchronization-setup)
