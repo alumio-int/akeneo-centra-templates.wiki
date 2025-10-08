@@ -5,7 +5,7 @@ In the Incoming section of data synchronization from the Alumio schema to the Ce
 
 * Open the transformer inside the incoming configurations "Akeneo to Centra - Products - Filter By Previous storage entities".
 
-![image](https://github.com/user-attachments/assets/861ef5a5-8cc6-4220-a205-41c0111072c8)
+<img width="1263" height="705" alt="image" src="https://github.com/user-attachments/assets/b7af9ed2-87e2-4650-9abb-c0f2261dabff" />
 
 * Go to the storage “Akeneo to Centra - Products - Delta Storage”.
 
