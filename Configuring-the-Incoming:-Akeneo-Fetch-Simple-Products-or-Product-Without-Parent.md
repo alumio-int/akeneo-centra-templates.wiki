@@ -5,7 +5,7 @@ In the Incoming section of data synchronization from the Alumio schema to the Ce
 
 * Open the transformer inside the incoming configurations "Akeneo - Filter - Simple Product".
 
-![image](https://github.com/user-attachments/assets/dc28e56c-02b5-4702-98f2-9fc958104f8a)
+<img width="1357" height="1030" alt="image" src="https://github.com/user-attachments/assets/ac2847f7-ec4d-4f25-9494-8782739e806c" />
 
 * Go to the storage “Akeneo - Filter - Simple Products”.
 
