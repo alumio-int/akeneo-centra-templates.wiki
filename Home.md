@@ -1,6 +1,6 @@
 # Description
 
-**The Akeneo-Centra Template** facilitates seamless product data retrieval from Akeneo and transfers it to Magento 2.
+**The Akeneo-Centra Template** facilitates seamless product data retrieval from Akeneo and transfers it to Centra.
 
 The Template focuses on using Akeneo and Centra as target applications with Alumio serving as the middleware to ensure structured data transfer and precise data mapping.
 
