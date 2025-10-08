@@ -23,3 +23,16 @@
 * [Fetch children Product Model from Akeneo](https://github.com/alumio-int/akeneo-centra-templates/wiki/Fetching-children-Product-Model-from-Akeneo)
 * [Fetching Simple Products from Akeneo](https://github.com/alumio-int/akeneo-centra-templates/wiki/Fetching-Simple-Products-from-Akeneo)
 * [Automatic fetch complex product data from Akeneo to Alumio](https://github.com/alumio-int/akeneo-centra-templates/wiki/Automatic-fetching-product-data-from-Akeneo-to-Alumio)
+
+### Sending Product Data from Alumio to Centra
+
+* [Introduction](https://github.com/alumio-int/akeneo-centra-templates/wiki/Sending-Product-Data-from-Alumio-to-Centra-%E2%80%90-Route-Setup)
+* [Configuring the Incoming: Synchronize Products ‐ Fetch Storage Product Model Alumio Base](https://github.com/alumio-int/akeneo-centra-templates/wiki/Configuring-the-Incoming:-Synchronize-Products-%E2%80%90-Fetch-Storage-Product-Model-Alumio-Base)
+* [Configuring the Incoming: Akeneo - Fetch - Simple products or products without parent](https://github.com/alumio-int/akeneo-centra-templates/wiki/Configuring-the-Incoming:-Akeneo-Fetch-Simple-Products-or-Product-Without-Parent)
+* [Configuring the Route: Synchronize Products ‐ Akeneo to Centra](https://github.com/alumio-int/akeneo-centra-templates/wiki/Configuring-the-Route:-Synchronize-Products-%E2%80%90-Akeneo-to-Centra)
+* [Configuring the Route: Synchronize Products - Akeneo to Centra (Simple Product)](https://github.com/alumio-int/akeneo-centra-templates/wiki/Configuring-the-Route:-Synchronize-Products-%E2%80%90-Akeneo-to-Centra-Simple-Product)
+
+
+### The Template Export
+
+* [The Template export](https://github.com/alumio-int/akeneo-centra-templates/wiki/The-Template-Export)
