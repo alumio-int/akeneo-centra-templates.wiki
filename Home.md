@@ -22,7 +22,7 @@ Akeneo v1: https://api.akeneo.com/concepts/products.html
 
 Alumio v3.98-RC1: https://apidocs.alumio.com/ 
 
-Centra: https://doc.magentochina.org/swagger/
+Centra v3.97: https://doc.magentochina.org/swagger/
 
 # Business Rules and Assumptions
 
