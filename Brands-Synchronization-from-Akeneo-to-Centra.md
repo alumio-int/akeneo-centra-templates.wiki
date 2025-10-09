@@ -9,10 +9,10 @@ You can make this automatically using scheduler in [Automatic brands synchroniza
 ](https://github.com/alumio-int/akeneo-centra-templates/wiki/Automatic-brands-synchronization-setup).
 
 The data flow between systems is as follows:
-* A brand created or updated inside the Akeneo system. (Entities -> Brands)
+* A brand created or updated inside the Akeneo system. (Entities -> Brands).
 * Alumio catches the change from the Incoming **"Akeneo - Fetch - Brands"** and creates a task.
 * Alumio processed the task data to be suited to Centra using the Outgoing **"Centra - Send - Brand"**.
 * The data is further sent into Centra as Brand. 
 
-An example about the payload to Centra looks like this
+An example of the payload to Centra looks like this:
 <img width="653" height="193" alt="image" src="https://github.com/user-attachments/assets/15e70099-e49a-40cb-ada1-339ec11afe96" />
