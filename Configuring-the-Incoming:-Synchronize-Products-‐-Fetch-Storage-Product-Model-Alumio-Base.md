@@ -1,5 +1,5 @@
 # Description
-In the Incoming section of data synchronization from the Alumio schema to the Centra system, for the first run, minimal setup is required. The key configuration to adjust is to make sure that the delta storage was empty inside this transformer "Akeneo to Centra - Products - Filter By Previous storage entities".
+In the Incoming section of data synchronization from the Alumio schema to the Centra system, for the first run, minimal setup is required. The key configuration to adjust is to make sure that the delta storage is empty inside this transformer "Akeneo to Centra - Products - Filter By Previous storage entities".
 
 * Navigate to Incoming and locate the  **“Synchronize Products - Akeneo to Centra - Fetch Storage Product Model Alumio Base”** configuration.
 
